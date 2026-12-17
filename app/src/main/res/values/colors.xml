@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================== -->
+    <!-- POLICYMATE BRAND                           -->
+    <!-- ========================================== -->
+
+    <!-- Main PolicyMate brand color -->
+    <color name="pm_primary">#5B35D5</color>
+
+    <!-- Darker brand color for pressed/status areas -->
+    <color name="pm_primary_dark">#4322A8</color>
+
+    <!-- Soft brand tint for selected states -->
+    <color name="pm_primary_light">#EEE8FF</color>
+
+    <!-- Text/icon color displayed on primary -->
+    <color name="pm_on_primary">#FFFFFF</color>
+
+
+    <!-- ========================================== -->
+    <!-- APPLICATION BACKGROUNDS                    -->
+    <!-- ========================================== -->
+
+    <!-- Main application background -->
+    <color name="pm_background">#F7F7FA</color>
+
+    <!-- Card and elevated surface -->
+    <color name="pm_surface">#FFFFFF</color>
+
+    <!-- Slightly emphasized surface -->
+    <color name="pm_surface_variant">#F0F0F5</color>
+
+
+    <!-- ========================================== -->
+    <!-- TEXT                                        -->
+    <!-- ========================================== -->
+
+    <!-- Main headings and important information -->
+    <color name="pm_text_primary">#1A1A1F</color>
+
+    <!-- Supporting information -->
+    <color name="pm_text_secondary">#666670</color>
+
+    <!-- Disabled / low emphasis information -->
+    <color name="pm_text_disabled">#9A9AA3</color>
+
+    <!-- Text displayed on dark backgrounds -->
+    <color name="pm_text_on_dark">#FFFFFF</color>
+
+
+    <!-- ========================================== -->
+    <!-- STATUS COLORS                               -->
+    <!-- ========================================== -->
+
+    <!-- Successful payment / active state -->
+    <color name="pm_success">#18864B</color>
+
+    <!-- Due soon / attention -->
+    <color name="pm_warning">#C77A00</color>
+
+    <!-- Overdue / destructive action -->
+    <color name="pm_danger">#C62828</color>
+
+    <!-- Informational state -->
+    <color name="pm_info">#2563A6</color>
+
+
+    <!-- ========================================== -->
+    <!-- BORDERS / DIVIDERS                         -->
+    <!-- ========================================== -->
+
+    <color name="pm_border">#E2E2E8</color>
+
+    <color name="pm_divider">#ECECF1</color>
+
+
+    <!-- ========================================== -->
+    <!-- COMMON                                      -->
+    <!-- ========================================== -->
+
+    <color name="pm_black">#000000</color>
+
+    <color name="pm_white">#FFFFFF</color>
+
+
+    <!-- ========================================== -->
+    <!-- LEGACY COLORS                               -->
+    <!-- ========================================== -->
+    <!--
+        These are retained so existing source code
+        remains compatible while the UI is migrated
+        gradually to the PolicyMate design system.
+    -->
+
+    <color name="purple_200">#B794F6</color>
+    <color name="purple_500">#5B35D5</color>
+    <color name="purple_700">#4322A8</color>
+
+    <color name="teal_200">#80E8DD</color>
+    <color name="teal_700">#087F76</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>

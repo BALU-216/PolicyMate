@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PolicyMate"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- Authentication -->
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Dashboard -->
+        <activity
+            android:name=".activities.DashboardActivity"
+            android:exported="false" />
+
+        <!-- Sync Status activity -->
+        <activity
+            android:name=".activities.SyncStatusActivity"
+            android:exported="false" />
+
+        <!-- Customers -->
+        <activity
+            android:name=".activities.AddCustomerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.CustomerListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.CustomerDetailsActivity"
+            android:exported="false" />
+
+        <!-- Policies -->
+        <activity
+            android:name=".activities.AddPolicyActivity"
+            android:exported="false" />
+
+        <!-- Payments -->
+        <activity
+            android:name=".activities.RecordPaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.PaymentHistoryActivity"
+            android:exported="false" />
+
+        <!-- Reminders -->
+        <activity
+            android:name=".activities.RemindersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.SendReminderActivity"
+            android:exported="false" />
+
+        <!-- Reports -->
+        <activity
+            android:name=".activities.ReportsActivity"
+            android:exported="false" />
+
+        <!-- Profile -->
+        <activity
+            android:name=".activities.ProfileActivity"
+            android:exported="false" />
+
+        <!-- Policy Details -->
+        <activity
+            android:name=".activities.PolicyDetailsActivity"
+            android:exported="false" />
+
+        <!-- Synchronization -->
+
+
+
+
+        <!-- Login / Launcher -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Reminder Receivers -->
+        <receiver
+            android:name=".notifications.DailyReminderCheckReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".notifications.ReminderNotificationReceiver"
+            android:exported="false" />
+
+        <!-- PDF FileProvider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+
+        </provider>
+
+        <activity
+            android:name=".activities.EditCustomerActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

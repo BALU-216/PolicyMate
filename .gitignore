@@ -1,0 +1,35 @@
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.gradle/
+
+# Gradle build files
+build/
+app/build/
+
+# Local configuration
+local.properties
+*.local.properties
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp

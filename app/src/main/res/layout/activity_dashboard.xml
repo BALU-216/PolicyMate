@@ -1,0 +1,192 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F7F7FA">
+    <!--    =========================================================    -->
+    <!--    SCROLLABLE DASHBOARD CONTENT                                 -->
+    <!--    =========================================================    -->
+    <ScrollView android:id="@+id/dashboardScroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:clipToPadding="false" android:paddingBottom="92dp" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingEnd="20dp" android:paddingBottom="20dp">
+            <!--    =================================================    -->
+            <!--    HEADER                                               -->
+            <!--    =================================================    -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Good morning 👋" android:textColor="#666670" android:textSize="15sp"/>
+            <TextView android:id="@+id/tvWelcome" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Welcome, Agent" android:textColor="#15151A" android:textSize="28sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Manage your insurance business with confidence." android:textColor="#666670" android:textSize="15sp"/>
+            <!--    =================================================    -->
+            <!--    OVERVIEW                                             -->
+            <!--    =================================================    -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Overview" android:textColor="#15151A" android:textSize="22sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Today" android:textColor="#5B35D5" android:textSize="14sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <!--    =================================================    -->
+            <!--    KPI ROW 1                                            -->
+            <!--    =================================================    -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="13dp" android:orientation="horizontal">
+                <!--    CUSTOMERS    -->
+                <com.google.android.material.card.MaterialCardView android:id="@+id/cardCustomersKpi" android:layout_width="0dp" android:layout_height="150dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:clickable="true" android:focusable="true" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:rippleColor="#185B35D5" app:strokeColor="#E2E2E7" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="15dp">
+                        <FrameLayout android:layout_width="42dp" android:layout_height="42dp" android:background="#EEE8FF">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_kpi_customers" android:contentDescription="Customers icon"/>
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11dp" android:text="Customers" android:textColor="#666670" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvTotalCustomers" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="0" android:textColor="#15151A" android:textSize="26sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <!--    PREMIUM DUE / REMINDERS    -->
+                <com.google.android.material.card.MaterialCardView android:id="@+id/cardReminderKpi" android:layout_width="0dp" android:layout_height="150dp" android:layout_marginStart="6dp" android:layout_weight="1" android:clickable="true" android:focusable="true" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:rippleColor="#185B35D5" app:strokeColor="#E2E2E7" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="15dp">
+                        <FrameLayout android:layout_width="42dp" android:layout_height="42dp" android:background="#EEE8FF">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_kpi_reminders" android:contentDescription="Reminders icon"/>
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11dp" android:text="Reminders" android:textColor="#666670" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvDuesThisWeek" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="₹0.00" android:textColor="#15151A" android:textSize="22sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <!--    =================================================    -->
+            <!--    KPI ROW 2                                            -->
+            <!--    =================================================    -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="11dp" android:orientation="horizontal">
+                <!--    OVERDUE    -->
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_height="150dp" android:layout_marginEnd="6dp" android:layout_weight="1" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:strokeColor="#E2E2E7" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="15dp">
+                        <FrameLayout android:layout_width="42dp" android:layout_height="42dp" android:background="#FFF0F0">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_kpi_overdue" android:contentDescription="Overdue premium icon"/>
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11dp" android:text="Overdue Premium" android:textColor="#666670" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvOverdue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="₹0.00" android:textColor="#C62828" android:textSize="22sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <!--    COLLECTION    -->
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_height="150dp" android:layout_marginStart="6dp" android:layout_weight="1" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:strokeColor="#E2E2E7" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="15dp">
+                        <FrameLayout android:layout_width="42dp" android:layout_height="42dp" android:background="#EAF8F0">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_kpi_collected" android:contentDescription="Collected premium icon"/>
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11dp" android:text="Collected" android:textColor="#666670" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="This Month" android:textColor="#666670" android:textSize="11sp"/>
+                        <TextView android:id="@+id/tvCollected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1dp" android:text="₹0.00" android:textColor="#18864B" android:textSize="21sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <!--    =================================================    -->
+            <!-- MONTHLY COLLECTION TARGET -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardCollectionTarget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="1dp"
+                app:strokeColor="#E2E2E7"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Monthly Collection Target"
+                            android:textColor="#15151A"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSetCollectionTarget"
+                            style="@style/Widget.MaterialComponents.Button.TextButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:minHeight="40dp"
+                            android:text="Set target"
+                            android:textAllCaps="false" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/tvCollectionTarget"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="Target: Not set"
+                        android:textColor="#15151A"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvTargetCollected"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Collected this month: ₹0.00"
+                        android:textColor="#18864B"
+                        android:textSize="14sp" />
+                    <ProgressBar
+                        android:id="@+id/progressCollectionTarget"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="8dp"
+                        android:layout_marginTop="12dp"
+                        android:max="100"
+                        android:progress="0" />
+                    <TextView
+                        android:id="@+id/tvTargetRemaining"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Remaining: ₹0.00 · Achievement: 0%"
+                        android:textColor="#666670"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!--    TODAY'S FOLLOW-UPS                                   -->
+            <!--    =================================================    -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="27dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Today's Follow-ups" android:textColor="#15151A" android:textSize="22sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvViewAllReminders" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center" android:paddingStart="8dp" android:paddingEnd="8dp" android:text="View All" android:textColor="#5B35D5" android:textSize="14sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <!--    FOLLOW-UP CARD    -->
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardFollowUps" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:strokeColor="#E2E2E7" app:strokeWidth="1dp"/>
+            <!--    =================================================    -->
+            <!--    SMALL INFORMATION SECTION                            -->
+            <!--    =================================================    -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25dp" android:text="Manage your business" android:textColor="#15151A" android:textSize="20sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Customers, reminders, reports and account settings are always one tap away." android:textColor="#666670" android:textSize="14sp"/>
+        </LinearLayout>
+    </ScrollView>
+    <!--    =========================================================    -->
+    <!--    FIXED BOTTOM NAVIGATION                                     -->
+    <!--    =========================================================    -->
+    <com.google.android.material.card.MaterialCardView android:id="@+id/bottomNavigationCard" android:layout_width="match_parent" android:layout_height="70dp" android:layout_gravity="bottom" android:layout_marginStart="14dp" android:layout_marginEnd="14dp" android:layout_marginBottom="9dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="25dp" app:cardElevation="8dp" app:strokeColor="#E1E1E6" app:strokeWidth="1dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="4dp" android:paddingEnd="4dp">
+            <!--   Dashboard   -->
+            <LinearLayout android:id="@+id/btnDashboard" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_dashboard" android:tint="#5B35D5" android:contentDescription="Dashboard"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Dashboard" android:textColor="#5B35D5" android:textSize="10sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <!--   Customers   -->
+            <LinearLayout android:id="@+id/btnCustomers" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_customers" android:tint="#77777F" android:contentDescription="Customers"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Customers" android:textColor="#77777F" android:textSize="10sp"/>
+            </LinearLayout>
+            <!--   Add customer   -->
+            <FrameLayout android:id="@+id/btnAdd" android:layout_width="54dp" android:layout_height="54dp" android:layout_marginStart="3dp" android:layout_marginEnd="3dp" android:background="@drawable/bg_dashboard_add_button" android:clickable="true" android:focusable="true" android:elevation="7dp" android:contentDescription="Add customer">
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="+" android:textColor="#FFFFFF" android:textSize="31sp"/>
+            </FrameLayout>
+            <!--   Reminders: alarm clock icon   -->
+            <LinearLayout android:id="@+id/btnReminders" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_reminders" android:tint="#77777F" android:contentDescription="Reminders alarm clock"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Reminders" android:textColor="#77777F" android:textSize="10sp"/>
+            </LinearLayout>
+            <!--   Profile   -->
+            <LinearLayout android:id="@+id/btnProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_profile" android:tint="#77777F" android:contentDescription="Profile"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Profile" android:textColor="#77777F" android:textSize="10sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

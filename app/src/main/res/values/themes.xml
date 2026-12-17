@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        PolicyMate main application theme.
+
+        We intentionally keep a DarkActionBar for this
+        batch because the existing Activities currently
+        rely on the application's ActionBar.
+
+        The visual shell/navigation will be improved in
+        a later batch after the individual screens have
+        the new design foundation.
+    -->
+
+    <style
+        name="Theme.PolicyMate"
+        parent="Theme.MaterialComponents.Light.DarkActionBar">
+
+        <!-- ====================================== -->
+        <!-- BRAND                                  -->
+        <!-- ====================================== -->
+
+        <item name="colorPrimary">@color/pm_primary</item>
+
+        <item name="colorPrimaryVariant">
+            @color/pm_primary_dark
+        </item>
+
+        <item name="colorOnPrimary">
+            @color/pm_on_primary
+        </item>
+
+
+        <!-- ====================================== -->
+        <!-- SECONDARY                              -->
+        <!-- ====================================== -->
+
+        <item name="colorSecondary">
+            @color/pm_primary
+        </item>
+
+        <item name="colorSecondaryVariant">
+            @color/pm_primary_dark
+        </item>
+
+        <item name="colorOnSecondary">
+            @color/pm_on_primary
+        </item>
+
+
+        <!-- ====================================== -->
+        <!-- APPLICATION SURFACES                   -->
+        <!-- ====================================== -->
+
+        <item name="android:windowBackground">
+            @color/pm_background
+        </item>
+
+        <item name="colorSurface">
+            @color/pm_surface
+        </item>
+
+        <item name="colorOnSurface">
+            @color/pm_text_primary
+        </item>
+
+
+        <!-- ====================================== -->
+        <!-- TEXT                                   -->
+        <!-- ====================================== -->
+
+        <item name="android:textColorPrimary">
+            @color/pm_text_primary
+        </item>
+
+        <item name="android:textColorSecondary">
+            @color/pm_text_secondary
+        </item>
+
+
+        <!-- ====================================== -->
+        <!-- STATUS BAR                             -->
+        <!-- ====================================== -->
+
+        <item name="android:statusBarColor">
+            @color/pm_primary_dark
+        </item>
+
+        <item name="android:navigationBarColor">
+            @color/pm_black
+        </item>
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+
+        <!-- ====================================== -->
+        <!-- ACTION BAR                             -->
+        <!-- ====================================== -->
+
+        <item name="actionBarStyle">
+            @style/PolicyMateActionBar
+        </item>
+
+    </style>
+
+
+    <!-- ========================================== -->
+    <!-- POLICYMATE ACTION BAR                      -->
+    <!-- ========================================== -->
+
+    <style
+        name="PolicyMateActionBar"
+        parent="@style/Widget.MaterialComponents.ActionBar.Solid">
+
+        <item name="background">
+            @color/pm_primary
+        </item>
+
+        <item name="titleTextStyle">
+            @style/PolicyMateActionBarTitle
+        </item>
+
+    </style>
+
+
+    <!-- ========================================== -->
+    <!-- ACTION BAR TITLE                           -->
+    <!-- ========================================== -->
+
+    <style
+        name="PolicyMateActionBarTitle"
+        parent="@style/TextAppearance.MaterialComponents.Headline6">
+
+        <item name="android:textColor">
+            @color/pm_on_primary
+        </item>
+
+    </style>
+
+</resources>
