@@ -110,20 +110,13 @@ The database manages agent, customer, policy, installment, payment, reminder and
 
 ## Application Screenshots
 
-### Dashboard
+![Login Screen](screenshots/login.png)
+
 ![Dashboard](screenshots/dashboard.png)
 
-### Customer Management
 ![Customers](screenshots/customers.png)
 
-### Policy Management
 ![Policies](screenshots/policies.png)
-
-### Payment Management
-![Payments](screenshots/payments.png)
-
-### Reminders
-![Reminders](screenshots/reminders.png)
 
 ## Future Enhancements
 
